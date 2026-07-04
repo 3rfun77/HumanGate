@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: humangate
+      POSTGRES_USER: humangate
+      POSTGRES_PASSWORD: humangate
+    ports:
+      - "55432:5432"
+    volumes:
+      - ./data/postgres:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    ports:
+      - "56379:6379"

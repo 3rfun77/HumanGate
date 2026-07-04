@@ -1,0 +1,1 @@
+"""Procedural CAPTCHA rendering primitives."""

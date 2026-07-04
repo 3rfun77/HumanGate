@@ -1,0 +1,1 @@
+"""HumanGate FastAPI application package."""

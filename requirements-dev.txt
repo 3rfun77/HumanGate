@@ -1,0 +1,13 @@
+# HumanGate development and test dependencies.
+#
+# Install from the repository root:
+#   python -m pip install -r requirements-dev.txt
+
+-r requirements.txt
+
+pytest>=8.0,<9.0
+pytest-asyncio>=0.23,<1.0
+httpx>=0.27,<1.0
+ruff>=0.5,<1.0
+mypy>=1.10,<2.0
+types-redis>=4.6,<5.0

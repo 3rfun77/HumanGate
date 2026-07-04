@@ -1,0 +1,11 @@
+[project]
+name = "humangate-worker"
+version = "0.1.0"
+description = "Background worker for HumanGate"
+requires-python = ">=3.11"
+dependencies = [
+  "humangate-core",
+]
+
+[tool.uv.sources]
+humangate-core = { workspace = true }

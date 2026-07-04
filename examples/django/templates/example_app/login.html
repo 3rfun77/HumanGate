@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HumanGate Django Example</title>
+    <script src="{{ api_base_url }}/widget.js" async defer></script>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font: 15px system-ui, -apple-system, Segoe UI, sans-serif;
+        background: #f6f8fb;
+        color: #172033;
+      }
+      main {
+        width: min(420px, calc(100vw - 32px));
+      }
+      form {
+        display: grid;
+        gap: 14px;
+      }
+      input, button {
+        min-height: 40px;
+        border-radius: 6px;
+        border: 1px solid #cbd5e1;
+        padding: 0 12px;
+        font: inherit;
+      }
+      button {
+        border-color: #165a72;
+        background: #165a72;
+        color: white;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Login</h1>
+      <form method="post" action="/">
+        <input name="email" type="email" placeholder="email@example.com" autocomplete="email" required>
+        <div
+          class="humangate-widget"
+          data-site-key="{{ site_key }}"
+          data-action="login"
+          data-domain="{{ domain }}"
+          data-token-field="humangate_token">
+        </div>
+        <button type="submit">Sign in</button>
+      </form>
+    </main>
+  </body>
+</html>

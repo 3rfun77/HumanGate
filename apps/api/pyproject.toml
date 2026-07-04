@@ -1,0 +1,22 @@
+[project]
+name = "humangate-api"
+version = "0.1.0"
+description = "FastAPI server for HumanGate CAPTCHA"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "pydantic>=2.7",
+  "pydantic-settings>=2.3",
+  "sqlalchemy>=2.0",
+  "asyncpg>=0.29",
+  "redis>=5.0",
+  "uvicorn[standard]>=0.30",
+  "alembic>=1.13",
+  "humangate-core",
+]
+
+[project.scripts]
+humangate-api = "humangate_api.cli:main"
+
+[tool.uv.sources]
+humangate-core = { workspace = true }

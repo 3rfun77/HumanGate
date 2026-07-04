@@ -1,0 +1,7 @@
+# Dependencies for local example applications.
+
+-r requirements-dev.txt
+
+python-multipart>=0.0.9,<1.0
+Django>=4.2,<6.0
+Flask>=3.0,<4.0
